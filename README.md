@@ -14,6 +14,13 @@ I engineer blockchain and AI systems, from smart contract architecture to produc
 | **X** | [@moulderofweb3](https://x.com/moulderofweb3) |
 | **LinkedIn** | [linkedin.com/in/ogundejimichael](https://www.linkedin.com/in/ogundejimichael) |
 
+## Hackathon wins
+
+- **1st place**, [PayOn](https://getpayon.vercel.app): Solana payments for merchants, built on Pollar
+- **2nd place**, [KORA](https://github.com/mikemoulder/kora): Pollar Hackathon on Boundless
+- **Top winners**, [Chog Date](https://github.com/mikemoulder/chog-date): Chogathon 2026
+- **Top winners**, [Ocus AI](https://ocus-ai.vercel.app): Build an Agent hackathon
+
 ## Selected work
 
 | Project | What it is | Built with |
@@ -24,6 +31,8 @@ I engineer blockchain and AI systems, from smart contract architecture to produc
 | [Conduit](https://github.com/mikemoulder/conduit) | Agentic trading on Solana, with limits enforced by an on-chain program | Solana, Rust, TypeScript |
 | [Shadowfork](https://github.com/mikemoulder/shadowfork) | Transaction simulator for QIE on a local EVM fork | TypeScript, EVM |
 | [KORA](https://github.com/mikemoulder/kora) | Nigerian bank transfers to USDC on Stellar. 2nd place, Pollar Hackathon | TypeScript, Stellar |
+| [PayOn](https://github.com/mikemoulder/payon) | One merchant account for Solana payments at the counter, online and from AI agents. 1st place | Solana, Expo, Next.js, Supabase |
+| [Xero](https://github.com/mikemoulder/XeroAI) | Job-search assistant with live listings, streaming answers and a tested FastAPI backend | Python, FastAPI, Vercel |
 | [Fuzzloom](https://github.com/mikemoulder/fuzzloom) | Property-based and differential testing for Fe smart contracts | TypeScript, Fe |
 
 ## Experience
